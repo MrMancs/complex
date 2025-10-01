@@ -1,3 +1,11 @@
+/**
+ * Complex class implements complex number calculations
+ *
+ * @author Marcell Szatmari
+ * @version 1.0
+ * @since 2025.10.01
+ */
+
 class Complex {
     double real;
     double imag;
@@ -10,6 +18,9 @@ class Complex {
     /**
      * Constructor receiving a complex number as string
      *
+     * @author Marcell Szatmari
+     * @description Can contain math bugs.
+     * @since 2025.10.01
      * @param zStr "a + bi" formatted complex number
      *
      * */
